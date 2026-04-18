@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goyal Hospital AI Agent</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <section class="hero-copy">
+        <p class="eyebrow">Custom Website AI Agent</p>
+        <h1>Goyal Hospital ke liye patient-friendly AI assistant.</h1>
+        <p class="hero-text">
+          Ye demo agent website visitors ko department dhoondhne, doctor samajhne, contact details lene, aur appointment intent capture karne mein help karta hai.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-button" href="tel:+911294883584">Call Now</a>
+          <a class="ghost-button" href="https://goyalhospitalfaridabad.com/contact/" target="_blank" rel="noreferrer">Open Contact Page</a>
+        </div>
+
+        <ul class="hero-points">
+          <li>24/7 emergency escalation</li>
+          <li>Department routing for common queries</li>
+          <li>Doctor and facility information</li>
+          <li>Medical safety disclaimer included</li>
+        </ul>
+      </section>
+
+      <aside class="hero-card">
+        <p class="hero-card-label">Live role</p>
+        <h2>Goyal Hospital Care Guide</h2>
+        <p class="hero-card-text">
+          Friendly, fast, and conversion-focused. It answers common patient questions and pushes urgent cases to call immediately.
+        </p>
+
+        <div class="info-stack">
+          <div class="info-pill">
+            <span class="pill-label">Emergency</span>
+            <strong>0129-4883584 / 9312294755</strong>
+          </div>
+          <div class="info-pill">
+            <span class="pill-label">Location</span>
+            <strong>Sector 8, Faridabad</strong>
+          </div>
+          <div class="info-pill">
+            <span class="pill-label">Hours</span>
+            <strong>24/7 Open</strong>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <main class="workspace">
+      <section class="panel overview-panel">
+        <div class="panel-heading">
+          <p class="panel-kicker">Agent Scope</p>
+          <h2>What this AI handles</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="mini-card">
+            <h3>Appointment Help</h3>
+            <p>Patients ko call, email, ya contact page ki direction deta hai aur required details batata hai.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Department Match</h3>
+            <p>Piles, gynecology, urology, orthopaedics, paediatrics, radiology, medicine, pathology, cardiology ke basics route karta hai.</p>
+          </article>
+          <article class="mini-card">
+            <h3>Doctor Discovery</h3>
+            <p>Site par listed doctors aur specialties ke basis par visitor ko right doctor tak le jata hai.</p>
+          </article>
+          <article class="mini-card warning-card">
+            <h3>Safety Guardrails</h3>
+            <p>Emergency ya severe symptom mention hote hi direct phone escalation karta hai. Diagnosis ya prescription nahi deta.</p>
+          </article>
+        </div>
+
+        <div class="knowledge-card">
+          <p class="prompt-label">Knowledge loaded from website</p>
+          <ul class="knowledge-list">
+            <li>Trusted multispeciality hospital, 50-bedded surgical center</li>
+            <li>24/7 emergency, pharmacy, ICU, preventive checkups</li>
+            <li>Known focus areas include piles treatment, surgery, gynecology, orthopaedics, urology, radiology</li>
+            <li>Address, phone, email, and team info mapped into responses</li>
+          </ul>
+        </div>
+
+        <div class="lead-card">
+          <div class="panel-heading lead-heading">
+            <p class="panel-kicker">Lead Capture</p>
+            <h2>Appointment request</h2>
+          </div>
+
+          <form id="leadForm" class="lead-form">
+            <label class="field">
+              <span>Patient name</span>
+              <input id="leadName" name="name" type="text" placeholder="Jaise: Rahul Kumar" required>
+            </label>
+
+            <div class="field-row">
+              <label class="field">
+                <span>Phone</span>
+                <input id="leadPhone" name="phone" type="tel" placeholder="10 digit mobile number" required>
+              </label>
+              <label class="field">
+                <span>Age</span>
+                <input id="leadAge" name="age" type="number" min="0" max="120" placeholder="Age">
+              </label>
+            </div>
+
+            <label class="field">
+              <span>Department</span>
+              <select id="leadDepartment" name="department">
+                <option value="">Select department</option>
+                <option value="Piles / General Surgery">Piles / General Surgery</option>
+                <option value="Gynecology">Gynecology</option>
+                <option value="Orthopaedics">Orthopaedics</option>
+                <option value="Urology">Urology</option>
+                <option value="Radiology">Radiology</option>
+                <option value="Paediatrics">Paediatrics</option>
+                <option value="Internal Medicine">Internal Medicine</option>
+                <option value="Pathology">Pathology</option>
+                <option value="Cardiology">Cardiology</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Problem / symptoms</span>
+              <textarea id="leadConcern" name="concern" rows="4" placeholder="Short description likhiye"></textarea>
+            </label>
+
+            <label class="field">
+              <span>Preferred time</span>
+              <input id="leadTime" name="time" type="text" placeholder="Jaise: Kal subah ya evening">
+            </label>
+
+            <div class="lead-actions">
+              <button class="primary-button" type="submit">Send to WhatsApp</button>
+              <a id="callLink" class="ghost-button" href="tel:+911294883584">Call Front Desk</a>
+            </div>
+          </form>
+
+          <p id="leadStatus" class="lead-status">Form submit karne par WhatsApp mein ready-made appointment message open hoga.</p>
+        </div>
+      </section>
+
+      <section class="panel chat-panel">
+        <div class="panel-heading">
+          <p class="panel-kicker">Patient Chat</p>
+          <h2>Ask the AI agent</h2>
+        </div>
+
+        <div class="chip-row" id="chipRow">
+          <button class="chip" type="button" data-question="Appointment book karni hai">Appointment</button>
+          <button class="chip" type="button" data-question="Piles treatment ki information">Piles treatment</button>
+          <button class="chip" type="button" data-question="Kaun kaun se departments hain?">Departments</button>
+          <button class="chip" type="button" data-question="Emergency number kya hai?">Emergency</button>
+          <button class="chip" type="button" data-question="Doctors ke baare mein batao">Doctors</button>
+          <button class="chip" type="button" data-question="Mujhe appointment form bharna hai">Lead form</button>
+        </div>
+
+        <div id="chatLog" class="chat-log" aria-live="polite"></div>
+
+        <form id="chatForm" class="chat-form">
+          <label class="sr-only" for="userMessage">Message</label>
+          <textarea id="userMessage" rows="3" placeholder="Jaise: piles ke liye kaun doctor hai, appointment kaise book karun, emergency mein kya karun..."></textarea>
+          <div class="chat-actions">
+            <p class="helper-text">Demo mode. Real website widget ya API integration next step hai.</p>
+            <button class="primary-button" type="submit">Send</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <template id="messageTemplate">
+    <article class="message">
+      <div class="message-meta">
+        <span class="message-author"></span>
+      </div>
+      <p class="message-body"></p>
+    </article>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>
